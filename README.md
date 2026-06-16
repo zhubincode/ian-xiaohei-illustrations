@@ -92,6 +92,21 @@ npm run build
 - `人设特点`
 - `关注入口`
 
+## 角色资产
+
+当前已经整理出的可用透明角色素材：
+
+- [xiaohei-boy-cutout.png](C:/Users/朱斌/Desktop/code/github/ian-xiaohei-illustrations/assets/xiaohei-boy-cutout.png:1)
+  首页主视觉基础头像
+- [xiaohei-boy-explain-cutout.png](C:/Users/朱斌/Desktop/code/github/ian-xiaohei-illustrations/assets/xiaohei-boy-explain-cutout.png:1)
+  适合知识讲解、栏目标题、说明卡片
+- [xiaohei-boy-recommend-cutout.png](C:/Users/朱斌/Desktop/code/github/ian-xiaohei-illustrations/assets/xiaohei-boy-recommend-cutout.png:1)
+  适合推荐内容、CTA、关注引导
+- [xiaohei-boy-study-cutout.png](C:/Users/朱斌/Desktop/code/github/ian-xiaohei-illustrations/assets/xiaohei-boy-study-cutout.png:1)
+  适合学习主题、内容封面、专题页
+
+每张透明图都保留了对应的 `*-chromakey.png` 源文件，便于后续继续编辑或重抠。
+
 ## 接下来可继续补的内容
 
 - 更多角色姿态图
